@@ -269,12 +269,18 @@ header[data-testid="stHeader"] {
 }
 
 [class*="st-key-dr-msg-"][class*="-user"] {
-    margin-left: 10%;
+    width: fit-content;
+    max-width: 88%;
+    margin-right: 0;
+    margin-left: auto;
     background: var(--dr-highlighter);
 }
 
 [class*="st-key-dr-msg-"][class*="-assistant"] {
-    margin-right: 10%;
+    width: fit-content;
+    max-width: 88%;
+    margin-right: auto;
+    margin-left: 0;
     background: var(--dr-card);
 }
 
@@ -346,6 +352,10 @@ header[data-testid="stHeader"] {
 .st-key-chat-input input::placeholder {
     color: rgba(51, 51, 51, 0.55) !important;
     -webkit-text-fill-color: rgba(51, 51, 51, 0.55) !important;
+}
+
+.st-key-chat-input [data-testid="InputInstructions"] {
+    display: none !important;
 }
 
 .st-key-send-button button {
