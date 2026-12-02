@@ -1,0 +1,28 @@
+# Python 3.11+
+
+# LangGraph / LangChain
+langgraph==1.2.25
+langchain==1.5.2
+langchain-core==1.8.5
+
+# Local LLM
+langchain-ollama==1.2.0
+
+# Web search
+ddgs==9.16.1
+
+# Web and PDF extraction
+requests==2.34.2
+beautifulsoup4==4.15.0
+pypdf==7.2.0
+
+# UI
+streamlit==1.68.0
+
+# Validation and retries
+pydantic==2.14.4
+tenacity==9.2.1
+
+# Testing
+pytest==9.2.0
+pytest-asyncio==1.5.0
